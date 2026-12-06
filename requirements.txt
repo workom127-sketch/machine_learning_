@@ -2,3 +2,4 @@ Flask
 requests
 numpy
 joblib
+scikit-learn
