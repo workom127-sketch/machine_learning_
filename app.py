@@ -5,10 +5,10 @@ from flask import Flask, request, jsonify
 # Initialize Flask application
 app = Flask(__name__)
 
-# Load the saved model and scaler artifacts
+# Load the saved model and scaler artifacts using absolute paths
 try:
-    model = joblib.load('logistic_regression_model.pkl')
-    scaler = joblib.load('scaler.pkl')
+    model = joblib.load('/content/logistic_regression_model.pkl')
+    scaler = joblib.load('/content/scaler.pkl')
     print("Model and scaler loaded successfully!")
 except Exception as e:
     print(f"Error loading artifacts: {str(e)}")
